@@ -1,0 +1,7 @@
+customer_id,name,email,city
+1,Ana Souza,ana@example.com,Belo Horizonte
+2,Bruno Lima,bruno@example.com,Contagem
+3,Carla Mendes,ANA@example.com,Betim
+4,,email-invalido,Nova Lima
+5,Diego Alves,diego@example.com,Sabara
+
